@@ -1,0 +1,7 @@
+*.lck
+*.bak
+fp-info-cache
+*.kicad_prl
+production/
+*-backups/
+*.zip
