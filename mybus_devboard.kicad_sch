@@ -5432,6 +5432,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 156.21) (xy 138.43 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e1fbd63-61bd-44b2-bf63-5bb798c53072")
+	)
+	(wire
+		(pts
 			(xy 210.82 50.8) (xy 210.82 49.53)
 		)
 		(stroke
@@ -6072,6 +6082,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 165.1) (xy 138.43 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c5db10d-1800-41ce-80da-1d0347dfd0cf")
+	)
+	(wire
+		(pts
 			(xy 257.81 49.53) (xy 257.81 50.8)
 		)
 		(stroke
@@ -6679,6 +6699,16 @@
 			(type default)
 		)
 		(uuid "efb8c672-1c77-418a-8778-e83b08be01d9")
+	)
+	(wire
+		(pts
+			(xy 138.43 172.72) (xy 138.43 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efd4836d-9ace-407e-b88c-c935f80c7f18")
 	)
 	(wire
 		(pts
@@ -7650,6 +7680,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 138.43 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a426974-0013-4328-9b8f-3cd7c7f6eeb5")
+		(property "Reference" "R20"
+			(at 140.97 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 140.97 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 136.652 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 138.43 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c91a39f7-52eb-4b8d-abe8-d2a3c222edaa")
+		)
+		(pin "1"
+			(uuid "5ee01118-fd4a-492d-80fb-79309c070306")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 71.12 40.64 0)
 		(unit 1)
@@ -8476,6 +8576,72 @@
 			(project "mybus_devboard"
 				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
 					(reference "GD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 138.43 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21ea8d8d-eab3-4ba9-b59d-af01c2340b9c")
+		(property "Reference" "#PWR15"
+			(at 138.43 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 138.43 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 138.43 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1b5b4902-9e75-46b1-b5ea-75e42815af7f")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "#PWR15")
 					(unit 1)
 				)
 			)
@@ -12194,6 +12360,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 138.43 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d504d19b-b5cb-41cc-b073-bb258d0c16a6")
+		(property "Reference" "D12"
+			(at 141.351 169.2853 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 141.351 171.7096 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 138.43 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 138.43 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5cf25c32-229d-4f03-9795-450530539216")
+		)
+		(pin "2"
+			(uuid "1434164e-cfa7-47df-8e3b-e4ffa6742a93")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 176.53 90.17 0)
 		(unit 1)
@@ -13072,6 +13308,72 @@
 			(project "mybus_devboard"
 				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 138.43 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4c1e57a-5d23-4ceb-8305-df4ce124dd0a")
+		(property "Reference" "#PWR23"
+			(at 138.43 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "31594e7a-8834-44b5-9623-83b4d8f745b4")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "#PWR23")
 					(unit 1)
 				)
 			)
