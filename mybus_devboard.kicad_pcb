@@ -3830,7 +3830,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at -0.04 1.58 90)
+			(at 2.69 -0.015 90)
 			(layer "F.SilkS")
 			(uuid "dbe8e77d-e673-485a-83b6-e83b064af15c")
 			(effects
@@ -4805,7 +4805,7 @@
 		(descr "http://www.alps.com/prod/info/E/HTML/Tact/SurfaceMount/SKRK/SKRKAHE020.html")
 		(tags "SMD SMT button")
 		(property "Reference" "SW2"
-			(at 0 -2.25 90)
+			(at -0.01 2.33 90)
 			(layer "F.SilkS")
 			(uuid "6d15d700-aad9-41ea-86e2-6088f2b93773")
 			(effects
@@ -5569,7 +5569,7 @@
 		(descr "Inductor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "inductor")
 		(property "Reference" "L1"
-			(at 3.24 -0.03 0)
+			(at 0.075 2.32 0)
 			(layer "F.SilkS")
 			(uuid "7907283c-d463-49dd-8293-beb57c77040a")
 			(effects
@@ -8403,7 +8403,7 @@
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U1"
-			(at 3.32 0.19 0)
+			(at 2.76 -0.025 0)
 			(layer "F.SilkS")
 			(uuid "44135443-25f2-47e2-9a45-126791b93d03")
 			(effects
@@ -10420,7 +10420,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D8"
-			(at 0 -1.43 90)
+			(at -0.1725 1.55 90)
 			(layer "F.SilkS")
 			(uuid "dad88158-e59c-4750-95bb-9025699cc28f")
 			(effects
@@ -12879,7 +12879,7 @@
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
-			(at 0 -2.4 90)
+			(at -0.0425 2.405 90)
 			(layer "F.SilkS")
 			(uuid "d19cde58-41a5-4fcc-bbc9-27c954e35636")
 			(effects
@@ -13163,7 +13163,7 @@
 		(descr "http://www.alps.com/prod/info/E/HTML/Tact/SurfaceMount/SKRK/SKRKAHE020.html")
 		(tags "SMD SMT button")
 		(property "Reference" "SW1"
-			(at 0.44 3.3 90)
+			(at -0.01 -2.45 90)
 			(layer "F.SilkS")
 			(uuid "e8f1e822-376b-49a2-a6dd-e7d0d32c25bd")
 			(effects
@@ -15996,7 +15996,7 @@
 		(descr "Through hole straight pin header, 2x03, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J2"
-			(at 1.2725 -2.3725 90)
+			(at 2.83 7.31 90)
 			(layer "F.SilkS")
 			(uuid "6c7a3b7b-baad-46ce-881b-091d1328ad69")
 			(effects
