@@ -2426,6 +2426,7 @@
 		(property "Reference" "C5"
 			(at 2.4125 2.225 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ff089a22-0809-4917-b359-4c930c11e705")
 			(effects
 				(font
@@ -3720,7 +3721,7 @@
 			)
 		)
 		(property "Value" "V+"
-			(at 0 1.55 0)
+			(at 0 -1.6 0)
 			(layer "F.SilkS")
 			(uuid "e6fc109f-9584-438d-916d-65a3e087eed6")
 			(effects
@@ -4058,6 +4059,7 @@
 		(property "Value" "S+"
 			(at 0 1.55 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b28338c5-a63d-4696-a359-2cabb1ad6cd1")
 			(effects
 				(font
@@ -4594,7 +4596,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "GD2"
-			(at 0 1.7375 90)
+			(at 3.62 -0.0025 90)
 			(layer "F.SilkS")
 			(uuid "0183d077-27c7-4819-b3e1-9219b8342308")
 			(effects
@@ -6424,7 +6426,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R27"
-			(at -0.56 1.12 360)
+			(at -0.56 1.12 0)
 			(layer "F.SilkS")
 			(uuid "47e71ba7-5597-4d2a-af37-b4e06af2ce2a")
 			(effects
@@ -6435,7 +6437,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 0 1.17 360)
+			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "8d593727-37b7-402a-bf04-409d566d27c5")
 			(effects
@@ -6590,7 +6592,7 @@
 			(uuid "661b40bd-f761-4905-a6e8-eecc1e1268dc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "0a9e7ba6-78c8-4e18-8b61-c30da40f3b1f")
 			(effects
@@ -6637,8 +6639,9 @@
 		(descr "Through hole straight pin header, 1x15, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x15 2.54mm single row")
 		(property "Reference" "J5"
-			(at 0 -2.33 0)
+			(at -2.05 -2.31 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "0ed4b701-8595-4c43-b955-99f424b3be8e")
 			(effects
 				(font
@@ -7122,7 +7125,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R8"
-			(at 0 -1.17 90)
+			(at -0.08 1.22 90)
 			(layer "F.SilkS")
 			(uuid "ea264766-7d0b-41e0-bd2a-2a9cfa24d4e6")
 			(effects
@@ -9799,7 +9802,7 @@
 			)
 		)
 		(property "Value" "V-"
-			(at 0 1.55 0)
+			(at -0.05 1.65175 0)
 			(layer "F.SilkS")
 			(uuid "e1beebee-d69f-4ab6-82ab-ec2a922ab672")
 			(effects
@@ -10865,11 +10868,11 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "890230c2-58b2-4e9a-93b8-31438e9b0100")
-		(at 121.49 77.9075 90)
+		(at 121.22 77.91 90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D8"
-			(at -0.1725 1.55 90)
+			(at 0.1675 -1.39 90)
 			(layer "F.SilkS")
 			(uuid "dad88158-e59c-4750-95bb-9025699cc28f")
 			(effects
@@ -13879,6 +13882,7 @@
 		(property "Reference" "C6"
 			(at 2.4425 -2.19 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "43f82cf7-7498-4f56-af40-beeaf10d4f68")
 			(effects
 				(font
@@ -15849,6 +15853,7 @@
 		(property "Value" "S-"
 			(at 0 1.55 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7c92c58b-4b9a-4a54-b5d3-e411ea577874")
 			(effects
 				(font
@@ -18942,8 +18947,9 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R21"
-			(at 0 -1.17 90)
+			(at -0.18 -1.07 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ec331b84-e8b2-4982-a2bf-ead211b6db5c")
 			(effects
 				(font
@@ -19971,6 +19977,18 @@
 		(layer "Edge.Cuts")
 		(uuid "826a4f7d-a92a-4176-aa86-2172d2cbaa8c")
 	)
+	(gr_text "DCEN\nPD6"
+		(at 125.7 59.41 0)
+		(layer "B.SilkS")
+		(uuid "04c4422d-1738-465e-8dc9-ae971db18e99")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify bottom mirror)
+		)
+	)
 	(gr_text "Please jump wire\ncontrol these MOS"
 		(at 102.44 68.73 0)
 		(layer "B.SilkS")
@@ -19981,6 +19999,253 @@
 				(thickness 0.1)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "V+"
+		(at 80.11 76.05 0)
+		(layer "B.SilkS")
+		(uuid "0d3d08c7-08af-4c7f-b09b-9ce0a66189c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PC7 MISO\n\nPC6 MOSI\n\nPC5 SCK\n\nPC4\n\nPC3\n\n3V3\n\nGND"
+		(at 124.38 88.57 0)
+		(layer "B.SilkS")
+		(uuid "32bf2b1b-3b48-4e34-85fb-b13e1a866676")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "V-"
+		(at 80.11 82.80175 0)
+		(layer "B.SilkS")
+		(uuid "4eeb6591-8259-40da-871e-74779315230c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "source files:\nhttps://github.com/XuHg-zjcn/mybus_devboard"
+		(at 115.78 93.83 0)
+		(layer "B.SilkS")
+		(uuid "53b089a7-c06c-467e-9ce8-6b92687ba14d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "DC 6-60V"
+		(at 82.14 79.4 90)
+		(layer "B.SilkS")
+		(uuid "9b6709a4-00b3-4494-a288-4a54a41362a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 80.1 89.33 0)
+		(layer "B.SilkS")
+		(uuid "a575555d-2a56-478e-ab61-05adf4983cc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "RS485"
+		(at 81.86 92.78 90)
+		(layer "B.SilkS")
+		(uuid "a7ba0bd3-ac70-4d4f-a74b-bef3e808acc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PD7 PKEY\n\n3V3\n\nGND\n\nPD0 ULED\n\nPD1 UKEY\n\nPD2 SCL\n\nPD3 SDA"
+		(at 124.38 70.67 0)
+		(layer "B.SilkS")
+		(uuid "af93ef9c-a5dc-437b-a818-4632346c55bb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "B"
+		(at 80.1 96.42 -0)
+		(layer "B.SilkS")
+		(uuid "cabb15e3-7c67-4f0e-b8da-248a4093a9f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA SCL GND 3V3"
+		(at 117.98 58.71 0)
+		(layer "B.SilkS")
+		(uuid "f0667368-e3e9-448e-bc78-5060bd3ff7bc")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify bottom mirror)
+		)
+	)
+	(gr_text "MyBus Devboard\nyyyy.mm.dd vx.x-gxxxxxxx\n\nCopyright (C) 2026  徐瑞骏\nLicense under CERN-OHL-W v2"
+		(at 110.96 81.19 0)
+		(layer "B.SilkS")
+		(uuid "f5a0bda9-17a8-46c2-92f0-a0b3b027b87d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.12)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "3V3 GND SCL SDA"
+		(at 117.98 58.42 0)
+		(layer "F.SilkS")
+		(uuid "1af06321-348e-4d6b-a5e5-9f89138b328d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "PD1\nUKEY"
+		(at 118.97 69.12 0)
+		(layer "F.SilkS")
+		(uuid "44658403-eaac-41c5-a0ba-acb563d561bd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify bottom)
+		)
+	)
+	(gr_text "PC7\n\nPC6\n\nPC5\n\nPC4\n\nPC3\n\n3V3\n\nGND"
+		(at 124.38 88.57 0)
+		(layer "F.SilkS")
+		(uuid "4c55cb59-5d57-49c3-860d-32917e9f325e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "DC 6-60V"
+		(at 82.14 79.4 90)
+		(layer "F.SilkS")
+		(uuid "584e913d-469b-4337-b01f-b89cd9004f1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "PD7\n\n3V3\n\nGND\n\nPD0\n\nPD1\n\nPD2\n\nPD3"
+		(at 124.38 70.67 0)
+		(layer "F.SilkS")
+		(uuid "58b76bfa-5357-4ca3-b485-d9cc01b50258")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "PD6"
+		(at 125.65 58.41 0)
+		(layer "F.SilkS")
+		(uuid "a0d734cf-4e97-44e8-9cd5-0c18bc8c37b4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 80.1 89.33 0)
+		(layer "F.SilkS")
+		(uuid "b1be9167-0207-4ddb-a673-7d3194c6efce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "RS485"
+		(at 81.86 92.78 90)
+		(layer "F.SilkS")
+		(uuid "b4914f70-235c-4b82-b068-5b9c4587675c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "PKEY"
+		(at 112.25 75.73 0)
+		(layer "F.SilkS")
+		(uuid "cf41e84f-4f35-4a7a-8750-988ae9561656")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 80.1 96.42 0)
+		(layer "F.SilkS")
+		(uuid "e1e0be77-8449-47c2-82b9-e003eb0f6411")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(segment
@@ -22544,12 +22809,20 @@
 		(uuid "db2496fb-fb28-46c0-8623-298b500290d4")
 	)
 	(segment
-		(start 121.5 76.01)
-		(end 121.5 77.11)
+		(start 121.5 76.8425)
+		(end 121.22 77.1225)
 		(width 0.2)
 		(layer "F.Cu")
 		(net 27)
-		(uuid "aceca994-5e84-458c-b588-638efe11a677")
+		(uuid "3fa7f9a9-21dc-42f5-9f9a-8d87ebcf1345")
+	)
+	(segment
+		(start 121.5 76.01)
+		(end 121.5 76.8425)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 27)
+		(uuid "9447a944-2a17-4140-bfba-482e3873797c")
 	)
 	(segment
 		(start 112.8 66.19)
