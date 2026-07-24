@@ -6847,6 +6847,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 154.94) (xy 152.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c39f3e0-92ea-4c67-ae6b-946b8dbdee20")
+	)
+	(wire
+		(pts
 			(xy 237.49 49.53) (xy 227.33 49.53)
 		)
 		(stroke
@@ -8037,6 +8047,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 172.72) (xy 152.4 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2b1cbd8-b7b3-43cf-9a12-3f82329c2cf8")
+	)
+	(wire
+		(pts
 			(xy 72.39 99.06) (xy 73.66 99.06)
 		)
 		(stroke
@@ -8264,6 +8284,16 @@
 			(type default)
 		)
 		(uuid "b97c79c6-56b3-4601-88a8-828d310dcc45")
+	)
+	(wire
+		(pts
+			(xy 152.4 165.1) (xy 152.4 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "badd2c7e-5e28-4c95-8014-ed0e4197ab15")
 	)
 	(wire
 		(pts
@@ -8935,6 +8965,16 @@
 		)
 		(uuid "fef19307-4ddb-4d19-a4fb-6ac6646a9a86")
 	)
+	(text "RS485 TX"
+		(exclude_from_sim no)
+		(at 152.4 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "218b8d2a-b0e1-4245-bdde-76326a2e4427")
+	)
 	(text "请使用飞线连接GPIO控制MOS"
 		(exclude_from_sim no)
 		(at 54.356 62.23 0)
@@ -8954,6 +8994,26 @@
 			)
 		)
 		(uuid "4427aa11-19aa-42e2-a716-32931a94cf43")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 138.684 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "88157cd6-211f-4f57-a454-b824151822d0")
+	)
+	(text "User LED(PD3)"
+		(exclude_from_sim no)
+		(at 121.158 182.372 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b9900b5c-7b3f-41f3-b608-89f35604f6ad")
 	)
 	(label "DC_EN"
 		(at 101.6 165.1 0)
@@ -9314,6 +9374,16 @@
 			(justify right bottom)
 		)
 		(uuid "8ee31ea8-20aa-4cc1-a3d3-068e9f68d725")
+	)
+	(label "MAX485_TR"
+		(at 152.4 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "961e7cee-0a6f-4cd3-949d-a2f30a49588c")
 	)
 	(label "SCL"
 		(at 73.66 91.44 0)
@@ -11438,6 +11508,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 152.4 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ea6fdf6-d398-4941-ae41-baf45235bc1c")
+		(property "Reference" "D13"
+			(at 155.321 169.2853 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 155.321 171.7096 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 152.4 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 152.4 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 152.4 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bb13e16e-ac35-4b2f-ac81-e82846aaab30")
+		)
+		(pin "2"
+			(uuid "3a008604-f363-42f9-b98b-861a11edfe95")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 237.49 44.45 0)
 		(unit 1)
@@ -12430,6 +12570,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 152.4 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c7a394a-5146-4772-9785-e6d88f67171d")
+		(property "Reference" "R27"
+			(at 154.94 158.7499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 154.94 161.2899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 150.622 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 152.4 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3eaf0b54-c1bc-45b4-94e9-5fa4ec20c884")
+		)
+		(pin "1"
+			(uuid "cc668f89-e446-40cd-8ebb-a5d7ee190d45")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 30.48 40.64 270)
 		(unit 1)
@@ -12709,6 +12919,72 @@
 			(project "mybus_devboard"
 				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
 					(reference "#PWR33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 173.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "643edeb0-0050-4975-a6a7-ddb972c2839a")
+		(property "Reference" "#PWR35"
+			(at 152.4 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "defebad5-cb16-4c60-99df-d2bf3131abd8")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "#PWR35")
 					(unit 1)
 				)
 			)
