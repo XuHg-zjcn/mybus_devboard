@@ -6350,6 +6350,12 @@
 		(uuid "6176360b-0762-4905-9ec3-f2a16599ee4b")
 	)
 	(junction
+		(at 83.82 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65cb147a-d836-40d3-a2dc-b12622b72b69")
+	)
+	(junction
 		(at 224.79 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6530,6 +6536,12 @@
 		(uuid "ce20e9cf-f106-4658-a3bf-f64a380d6b0c")
 	)
 	(junction
+		(at 100.33 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d322aaf7-6746-4807-8351-2641666a161c")
+	)
+	(junction
 		(at 74.93 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6540,6 +6552,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d98e17c7-d07f-4944-9e08-0c3255fd3efe")
+	)
+	(junction
+		(at 83.82 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc3aeb1d-c651-4baa-bd82-92e59f2a2245")
 	)
 	(junction
 		(at 210.82 100.33)
@@ -6570,10 +6588,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7385185-f167-4721-ba49-241906b97244")
-	)
-	(no_connect
-		(at 100.33 59.69)
-		(uuid "4a1aaf67-d14f-4fb5-82fb-fbd6f082a245")
 	)
 	(wire
 		(pts
@@ -6624,6 +6638,16 @@
 			(type default)
 		)
 		(uuid "03f6f1b9-600d-4cfb-8555-17e0d32699ed")
+	)
+	(wire
+		(pts
+			(xy 100.33 55.88) (xy 102.87 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "048fca5e-edf2-42a0-ab8e-7912ea441e7b")
 	)
 	(wire
 		(pts
@@ -6847,6 +6871,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 63.5) (xy 102.87 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19baddbe-326a-4ae4-9c21-a413d1ca49f5")
+	)
+	(wire
+		(pts
 			(xy 152.4 154.94) (xy 152.4 156.21)
 		)
 		(stroke
@@ -7034,6 +7068,16 @@
 			(type default)
 		)
 		(uuid "3503fc56-9c0e-4bd7-871a-e8394056e5c8")
+	)
+	(wire
+		(pts
+			(xy 83.82 63.5) (xy 86.36 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a98c96-aedd-4081-815a-bb012c89381e")
 	)
 	(wire
 		(pts
@@ -7294,6 +7338,16 @@
 			(type default)
 		)
 		(uuid "51e550e7-b542-4b2c-a593-cb2cb80dee1e")
+	)
+	(wire
+		(pts
+			(xy 100.33 55.88) (xy 100.33 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52e81f9f-650f-48d4-8802-05a1b24fed5a")
 	)
 	(wire
 		(pts
@@ -7844,6 +7898,16 @@
 			(type default)
 		)
 		(uuid "94c74db5-e641-48c7-91cc-fdb0b9ff34df")
+	)
+	(wire
+		(pts
+			(xy 83.82 55.88) (xy 86.36 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "955530ff-c2a7-45f4-8e3f-a7cada792ea1")
 	)
 	(wire
 		(pts
@@ -12436,6 +12500,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 102.87 59.69 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51c2adf2-8c68-4d7c-9512-d40ff0f310b3")
+		(property "Reference" "D15"
+			(at 104.902 58.1603 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 104.902 60.5846 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 102.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 102.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fefd1b2f-7461-4c4c-8dc7-b14100cbd655")
+		)
+		(pin "1"
+			(uuid "ce54d2ca-0e01-450d-98cb-7c0fffa50ae8")
+		)
+		(instances
+			(project "mybus_devboard"
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 243.84 100.33 90)
 		(unit 1)
@@ -13665,6 +13799,76 @@
 			(project "mybus_devboard"
 				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 86.36 59.69 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7469191a-cfe3-4902-8ae0-45961c5178b7")
+		(property "Reference" "D14"
+			(at 88.392 58.1603 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 88.392 60.5846 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 86.36 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 86.36 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 86.36 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2dc0adf2-843e-4e1b-9d6a-d302c1b964fe")
+		)
+		(pin "1"
+			(uuid "8a4049a8-f43e-43b8-98ee-0c8933d9ad3d")
+		)
+		(instances
+			(project ""
+				(path "/1e3ac00b-6c51-4e97-9d2d-23792f7312e1"
+					(reference "D14")
 					(unit 1)
 				)
 			)
